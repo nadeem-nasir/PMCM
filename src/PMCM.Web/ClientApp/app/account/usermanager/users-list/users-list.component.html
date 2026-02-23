@@ -1,0 +1,50 @@
+﻿<div class="row">
+    <div class="col-md-10">
+        <p-messages [(value)]="msgs" [closable]="true"></p-messages>
+    </div>
+</div>
+<div class="row">
+    <div class="col-lg-12">
+        <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Users management dashboard</h4>
+                <h6 class="card-subtitle">Users management dashboardthat served the purpose of some basic management of user accounts</h6>
+                <table>
+                    <p-table [value]="userList?.results" [responsive]="true" selectionMode="single" [paginator]="true" [rows]="10" [loading]="loading"
+                             [lazy]="true" (onLazyLoad)="loadListLazy($event)" >
+                        <ng-template pTemplate="header">
+                            <tr>
+                                <th style="width:4%"></th>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Action</th>
+                            </tr>
+                        </ng-template>
+                        <ng-template pTemplate="body" let-user>
+                            <tr [pSelectableRow]="user">
+                                <td style="width:4%">
+                                    <p-tableRadioButton [value]="user"></p-tableRadioButton>
+                                </td>
+                                <td>{{user.fullName}}</td>
+                                <td>{{user.email}}</td>
+                                <td>
+                                    <a (click)="Delete(user.id)" label="Delete" class="btn btn-danger btn-xs">Delete</a>&nbsp;&nbsp;
+                                    <a (click)="blockUser(user.id)" label="Block" class="btn btn-danger btn-xs">Block</a>&nbsp;&nbsp;
+                                    <a (click)="unblockUser(user.id)" label="Un block" class="btn btn-success btn-xs">Un block</a>&nbsp;&nbsp;
+                                </td>
+                            </tr>
+                        </ng-template>
+                    </p-table>
+                </table>
+                <br />
+                <div class="row">
+                    <div class="col-md-6 text-left">
+                        <button type="button" class="btn btn-info" (click)="goBack()"><i class="fa fa-arrow-left" aria-hidden="true"></i>  Go back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+

@@ -1,0 +1,53 @@
+@{
+    var loginProviders = Helpers.JsonSerialize((await SignInManager.GetExternalAuthenticationSchemesAsync()).ToList().Select(a => a.Name));
+}
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<script>
+    var appData =
+        {
+            loginProviders: JSON.parse('@Html.Raw(loginProviders)')
+        };
+</script>
+<AppPMCM asp-ng2-prerender-module="ClientApp/dist/main-server">
+    <div id="pre-bootstrap">
+        <div class="messaging">
+            <h1>
+               Loading...
+            </h1>
+            <div class="cs-loader">
+                <div class="cs-loader-inner">
+                    <label>&#9679</label>
+                    <label>&#9679</label>
+                    <label>&#9679</label>
+                    <label>&#9679</label>
+                    <label>&#9679</label>
+                    <label>&#9679</label>
+                </div>
+            </div>
+            <p>
+               SYSTEM - <span class="appName" style="font-style:italic">site tracker </span><span class="appName"> App </span> &copy; <a href="#">SiteTracker</a>
+            </p>
+        </div>
+    </div>
+</AppPMCM>
+<script src="~/dist/vendor.js" asp-append-version="true"></script>
+@section scripts
+    {
+    <script src="~/dist/main-client.js" asp-append-version="true"></script>
+}
+
+
+@* Original code *@
+@*@{
+        ViewData["Title"] = "Home Page";
+    }
+
+    <app asp-ng2-prerender-module="ClientApp/dist/main-server">Loading...</app>
+
+    <script src="~/dist/vendor.js" asp-append-version="true"></script>
+    @section scripts {
+        <script src="~/dist/main-client.js" asp-append-version="true"></script>
+    }*@

@@ -1,0 +1,108 @@
+<aside class="left-sidebar">
+    <!-- Sidebar scroll-->
+    <div class="scroll-sidebar">
+        <!-- User profile -->
+        <div class="user-profile">
+
+            <!-- User profile image -->
+            <div class="profile-img"> <img src="/MaterialPro/assets/images/1.jpg" alt="user" /> </div>
+            <!-- User profile text-->
+            <div class="profile-text">
+                <a href="#" class="dropdown-toggle link u-dropdown" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">Markarn Doe <span class="caret"></span></a>
+                <div class="dropdown-menu animated flipInY">
+                    <a href="#" class="dropdown-item"><i class="ti-user"></i> My Profile</a>
+                    <a href="#" class="dropdown-item"><i class="ti-wallet"></i> My Balance</a>
+                    <a href="#" class="dropdown-item"><i class="ti-email"></i> Inbox</a>
+                    <div class="dropdown-divider"></div> <a href="#" class="dropdown-item"><i class="ti-settings"></i> Account Setting</a>
+                    <div class="dropdown-divider"></div> <a href="login.html" class="dropdown-item"><i class="fa fa-power-off"></i> Logout</a>
+                </div>
+            </div>
+        </div>
+        <!-- End User profile text-->
+        <!-- Sidebar navigation-->
+        <nav class="sidebar-nav">
+            <ul id="sidebarnav">
+                <li class="nav-small-cap">PERSONAL</li>
+                <li>
+                    <a href="#" [routerLink]="['/public']" aria-expanded="false"><i class="fa fa-circle"></i><span class="hide-menu">Starter Info</span></a>
+                </li>
+                <li>
+                    <a class="has-arrow " href="" aria-expanded="false"><i class="mdi mdi-map-marker"></i><span class="hide-menu">With Dropdown</span></a>
+                    <ul aria-expanded="false" class="collapse">
+                        <li><a href="map-google.html">Google Maps</a></li>
+                        <li><a href="map-vector.html">Vector Maps</a></li>
+                    </ul>
+                </li>
+                <!--Users -->
+                <li>
+                <li>
+                    <a class="has-arrow waves-effect waves-dark" href="#" aria-expanded="false"><i class="ti-user"></i><span class="hide-menu">Users </span></a>
+                    <!--<a class="has-arrow " href="#" aria-expanded="false"><i class="mdi mdi-arrange-send-backward"></i><span class="hide-menu">Users</span></a>-->
+                    <ul aria-expanded="false" class="collapse">
+                        <li><a [routerLink]="['/users']">Users list</a></li>
+                        <li><a [routerLink]="['/users/users-invite']">Users Invite</a></li>
+                    </ul>
+                </li>
+                <!--end Users -->
+                <!-- users profile-->
+                <li>
+                    <a class="has-arrow " href="#" aria-expanded="false"><i class="mdi mdi-arrange-send-backward"></i><span class="hide-menu">Profile</span></a>
+                    <ul aria-expanded="false" class="collapse">
+                        <li><a [routerLink]="['/profile']">Profile</a></li>
+                        <li><a [routerLink]="['/profile-create']">Create Profile</a></li>                       
+                    </ul>
+                </li>
+                <!--end user profile-->
+            </ul>
+        </nav>
+        <!-- End Sidebar navigation -->
+    </div>
+    <!-- End Sidebar scroll-->
+    <!-- Bottom points-->
+    <div class="sidebar-footer">
+        <!-- item-->
+        <a href="" class="link" data-toggle="tooltip" title="Settings"><i class="ti-settings"></i></a>
+        <!-- item-->
+        <a href="" class="link" data-toggle="tooltip" title="Email"><i class="mdi mdi-gmail"></i></a>
+        <!-- item-->
+        <a href="" class="link" data-toggle="tooltip" title="Logout"><i class="mdi mdi-power"></i></a>
+    </div>
+    <!-- End Bottom points-->
+</aside>
+
+
+
+
+<!--<div class='main-nav'>
+    <div class='navbar navbar-inverse'>
+        <div class='navbar-header'>
+            <button type='button' class='navbar-toggle' data-toggle='collapse' data-target='.navbar-collapse'>
+                <span class='sr-only'>Toggle navigation</span>
+                <span class='icon-bar'></span>
+                <span class='icon-bar'></span>
+                <span class='icon-bar'></span>
+            </button>
+            <a class='navbar-brand' [routerLink]="['/home']">WebApplication1</a>
+        </div>
+        <div class='clearfix'></div>
+        <div class='navbar-collapse collapse'>
+            <ul class='nav navbar-nav'>
+                <li [routerLinkActive]="['link-active']">
+                    <a [routerLink]="['/home']">
+                        <span class='glyphicon glyphicon-home'></span> Home
+                    </a>
+                </li>
+                <li [routerLinkActive]="['link-active']">
+                    <a [routerLink]="['/counter']">
+                        <span class='glyphicon glyphicon-education'></span> Counter
+                    </a>
+                </li>
+                <li [routerLinkActive]="['link-active']">
+                    <a [routerLink]="['/fetch-data']">
+                        <span class='glyphicon glyphicon-th-list'></span> Fetch data
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>-->
